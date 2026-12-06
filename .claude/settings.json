@@ -1,30 +1,26 @@
 {
+  "permissions": {
+    "allow": []
+  },
   "extraKnownMarketplaces": {
-    "agents": {
+    "tjentic": {
       "source": {
         "source": "github",
-        "repo": "Concertable/agents"
-      },
-      "autoUpdate": true
-    },
-    "tj-agents": {
-      "source": {
-        "source": "github",
-        "repo": "tj-agents/marketplace"
-      },
-      "autoUpdate": true
+        "repo": "tjentic/marketplace"
+      }
     }
   },
   "enabledPlugins": {
-    "base@tj-agents": true,
-    "concertable@agents": true,
-    "dotnet@tj-agents": true,
-    "efcore@tj-agents": true,
-    "engineering@tj-agents": true,
-    "machine@tj-agents": true,
-    "personal@tj-agents": true
-  },
-  "permissions": {
-    "allow": []
+    "agent@tjentic": true,
+    "aspire@tjentic": true,
+    "aspnetcore@tjentic": true,
+    "design@tjentic": true,
+    "dev@tjentic": true,
+    "documentation@tjentic": true,
+    "dotnet@tjentic": true,
+    "efcore@tjentic": true,
+    "github@tjentic": true,
+    "github-actions@tjentic": true,
+    "learning@tjentic": true
   }
 }

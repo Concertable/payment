@@ -1,32 +1,36 @@
-# BEGIN repo-declared agent capabilities
-[marketplaces.agents]
+[marketplaces.tjentic]
 source_type = "git"
-source = "https://github.com/Concertable/agents.git"
+source = "https://github.com/tjentic/marketplace.git"
 
-[marketplaces.tj-agents]
-source_type = "git"
-source = "https://github.com/tj-agents/marketplace.git"
-sparse_paths = [".agents/plugins", ".claude-plugin", "plugins"]
-
-[plugins."base@tj-agents"]
+[plugins."agent@tjentic"]
 enabled = true
 
-[plugins."concertable@agents"]
+[plugins."aspire@tjentic"]
 enabled = true
 
-[plugins."dotnet@tj-agents"]
+[plugins."aspnetcore@tjentic"]
 enabled = true
 
-[plugins."efcore@tj-agents"]
+[plugins."design@tjentic"]
 enabled = true
 
-[plugins."engineering@tj-agents"]
+[plugins."dev@tjentic"]
 enabled = true
 
-[plugins."machine@tj-agents"]
+[plugins."documentation@tjentic"]
 enabled = true
 
-[plugins."personal@tj-agents"]
+[plugins."dotnet@tjentic"]
 enabled = true
 
-# END repo-declared agent capabilities
+[plugins."efcore@tjentic"]
+enabled = true
+
+[plugins."github@tjentic"]
+enabled = true
+
+[plugins."github-actions@tjentic"]
+enabled = true
+
+[plugins."learning@tjentic"]
+enabled = true
