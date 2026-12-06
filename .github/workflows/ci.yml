@@ -20,7 +20,9 @@ permissions:
   packages: read
 
 env:
-  GITHUB_PACKAGES_TOKEN: ${{ secrets.CONCERTABLE_PACKAGES_READ }}
+  # The run's own token: the org-level package PAT behind CONCERTABLE_PACKAGES_READ now returns 401.
+  # Each Concertable.* package this repository restores must grant it read access (package settings, Manage Actions access).
+  GITHUB_PACKAGES_TOKEN: ${{ github.token }}
   DOTNET_NOLOGO: true
 
 jobs:

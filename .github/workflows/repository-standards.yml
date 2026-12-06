@@ -1,0 +1,31 @@
+name: Repository standards
+'on':
+- pull_request
+- merge_group
+permissions:
+  contents: read
+jobs:
+  standards:
+    uses: tjentic/plugin-template/.github/workflows/repository-standards.yml@4380b749a5e14bba6b8ae90aae6ff087d0097755
+    with:
+      select: 'agent
+
+        dev
+
+        design
+
+        documentation
+
+        github
+
+        github-actions
+
+        dotnet
+
+        efcore
+
+        aspnetcore
+
+        aspire
+
+        learning'
