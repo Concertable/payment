@@ -3,24 +3,24 @@
     "allow": []
   },
   "extraKnownMarketplaces": {
-    "tjentic": {
+    "tommystandards": {
       "source": {
         "source": "github",
-        "repo": "tjentic/marketplace"
+        "repo": "tommystandards/marketplace"
       }
     }
   },
   "enabledPlugins": {
-    "agent@tjentic": true,
-    "aspire@tjentic": true,
-    "aspnetcore@tjentic": true,
-    "design@tjentic": true,
-    "dev@tjentic": true,
-    "documentation@tjentic": true,
-    "dotnet@tjentic": true,
-    "efcore@tjentic": true,
-    "github@tjentic": true,
-    "github-actions@tjentic": true,
-    "learning@tjentic": true
+    "agent@tommystandards": true,
+    "aspire@tommystandards": true,
+    "aspnetcore@tommystandards": true,
+    "design@tommystandards": true,
+    "dev@tommystandards": true,
+    "documentation@tommystandards": true,
+    "dotnet@tommystandards": true,
+    "efcore@tommystandards": true,
+    "github@tommystandards": true,
+    "github-actions@tommystandards": true,
+    "learning@tommystandards": true
   }
 }
